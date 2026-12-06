@@ -1,4 +1,4 @@
-# Usta Admin
+# Usta Admin Panel
 
 Usta chaqirish platformasining administrator paneli.
 
